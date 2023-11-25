@@ -1,5 +1,8 @@
 Welcome to the Note-Keeper-App wiki!
 
+
+Presentation: https://docs.google.com/presentation/d/1fm20BUoAuawbr0BweEHPrkmW_JvOfs4gQRDrJhqbXzI/edit#slide=id.p
+
 HTML: 
 <!DOCTYPE html>
 <html lang="en">
